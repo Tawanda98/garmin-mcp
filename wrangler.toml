@@ -1,0 +1,8 @@
+name = "garmin-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Stores your Garmin key and connector token, inside your own Cloudflare
+# account. Deploy to Cloudflare creates this for you automatically.
+[[kv_namespaces]]
+binding = "CONFIG"
